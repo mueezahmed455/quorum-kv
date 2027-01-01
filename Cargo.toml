@@ -1,0 +1,6 @@
+[package]
+name = "quorum-kv"
+version = "0.1.0"
+edition = "2024"
+description = "Zero-dependency Rust storage primitives: CRC32 WAL, Bloom-filtered LSM/SSTable engine, and deterministic 3-node Raft simulator"
+license = "MIT"
