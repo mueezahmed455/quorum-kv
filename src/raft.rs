@@ -536,7 +536,7 @@ mod tests {
                 c.isolate(victim);
                 for _ in 0..12 {
                     c.tick();
-                    if step % 4 == 0 {
+                    if step.is_multiple_of(4) {
                         let _ = c.propose(format!("seed{seed}-r{round}-p{step}"));
                     }
                     c.check_invariants().unwrap();

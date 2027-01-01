@@ -1,5 +1,7 @@
 # quorum-kv
 
+[![CI](https://github.com/mueezahmed455/quorum-kv/actions/workflows/ci.yml/badge.svg)](https://github.com/mueezahmed455/quorum-kv/actions/workflows/ci.yml)
+
 Minimal storage engine primitives written in pure Rust (`std` only, zero external crates, edition 2024):
 
 1. **CRC32 (`src/lib.rs`)** — IEEE 802.3 reflected polynomial `0xEDB88320` (verified against `b"123456789" == 0xCBF43926`).
